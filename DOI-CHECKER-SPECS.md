@@ -1,0 +1,33 @@
+Spezifikation
+
+Inhaltsverzeichnis
+•	Überprüfen
+o	Start auf der Weboberfläche
+o	Automatischer Start
+•	Historie 
+o	Historie Abfragen auf der Weboberfläche
+•	Response Code
+o	Nach Response Code ordnen
+
+Überprüfen
+Start auf der Weboberfläche
+1.	DOI Checken Button auswählen
+2.	Automatisches Prüfen
+3.	Email mit Ergebnis öffnen
+Automatischer Start
+1.	Automatischer Start
+2.	Automatisches Prüfen
+3.	Email mit Ergebnis öffnen
+Historie
+Historie Abfragen auf der Weboberfläche
+1.	Textfeld Historie abfragen auswählen
+2.	Eingabe mit Senden bestätigen
+3.	Ausgabe der Daten in einer Tabelle sortiert nach DOI
+Response Code
+Nach Response Code ordnen
+1.	Textfeld Nach RespondeCode sortieren auswählen
+2.	Eingabe mit Senden bestätigen
+3.	Ausgabe der Daten in einer Tabelle  sortiert nach Timestamp
+
+
+
