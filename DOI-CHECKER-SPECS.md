@@ -1,6 +1,6 @@
-# Spezifikation
 
-## Inhaltsverzeichnis
+
+# Inhaltsverzeichnis
 •	Überprüfen
 o	Start auf der Weboberfläche
 o	Automatischer Start
