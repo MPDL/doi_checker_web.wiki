@@ -1,7 +1,7 @@
 
 
 # Inhaltsverzeichnis 
-•	Überprüfen
+•	Überprüfen 
 o	Start auf der Weboberfläche
 o	Automatischer Start
 •	Historie 
