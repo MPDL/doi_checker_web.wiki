@@ -18,10 +18,13 @@ o	Nach Response Code ordnen
 ## Historie
 ### Historie Abfragen auf der Weboberfläche
 1.	Textfeld Historie abfragen auswählen
-2.	Eingabe mit Senden bestätigen
-3.	Ausgabe der Daten in einer Tabelle sortiert nach DOI
+2.	Eingabe der gewünschten DOI
+3.	Bestätigen der Eingabe mit Senden-Button
+4.	Ausgabe der Daten in einer Tabelle sortiert nach DOI
 ## Response Code
 ### Nach Response Code ordnen
-1.	Textfeld nach RespondeCode sortieren auswählen
-2.	Eingabe mit Senden bestätigen
-3.	Ausgabe der Daten in einer Tabelle  sortiert nach Timestamp
+1.	Textfeld Nach ResponseCode sortieren auswählen
+2.	Eingabe des gewünschten Response Codes
+3.	Bestätigen der Eingabe mit Senden-Button
+4.	Ausgabe der Daten in einer Tabelle sortiert nach Timestamp 
+
