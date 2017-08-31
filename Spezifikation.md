@@ -1,12 +1,11 @@
 ## Inhaltsverzeichnis
-•	### Überprüfen>   
-o	Start auf der Weboberfläche>   
-o	Automatischer Start>   
-•	### Historie>    
-o	Historie Abfragen auf der Weboberfläche>    
-•	### Response Code>   
-o	Nach Response Code ordnen>    
-
+•	Überprüfen  
+o	Start auf der Weboberfläche    
+o	Automatischer Start    
+•	Historie     
+o	Historie Abfragen auf der Weboberfläche   
+•	Response Code   
+o	Nach Response Code ordnen  
 ## Überprüfen
 ### Start auf der Weboberfläche
 1.	DOI Checken Button auswählen
